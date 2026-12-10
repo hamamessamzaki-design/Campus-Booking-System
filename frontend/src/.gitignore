@@ -1,0 +1,13 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# React / Vite
+frontend/node_modules/
+frontend/dist/
+
+# General
+.DS_Store
